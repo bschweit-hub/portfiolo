@@ -15,11 +15,11 @@ Outside of UD, I'm the Founder and President of Happy Dog Surf Shop, a 501(c)(3)
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Excel | 4 |
+| Python | 2 |
+| Data visualization | 3 |
+| Machine learning | 4 |
+| Presenting to a team | 5 |
 
 ## My projects
 
