@@ -1,14 +1,13 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Brandon 👋
 
-**(Your major) student · Future data analyst**
+**Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
 
 ## About me
 
-<!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+Outside of UD, I'm the Founder and President of Happy Dog Surf Shop, a 501(c)(3) nonprofit dedicated to supporting animal shelters, and a founding member of the Seeing Sounds music collective, where I have collaborated with RIAA Gold-certified musicians. 
 
 ## My skills
 
