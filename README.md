@@ -3,7 +3,7 @@
 **Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="200" alt="bhic headshot 2024" src="https://github.com/user-attachments/assets/22062617-efa2-4e45-94d4-f52ae8c88685" />
 
 ## About me
 
