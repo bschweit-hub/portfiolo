@@ -9,6 +9,12 @@
 
 Outside of UD, I'm the Founder and President of Happy Dog Surf Shop, a 501(c)(3) nonprofit dedicated to supporting animal shelters, and a founding member of the Seeing Sounds music collective, where I have collaborated with RIAA Gold-certified musicians. 
 
+## My Skills
+| Excel | 4 |
+| Python | 2 |
+| Data visualization | 3 |
+| Machine learning | 4 |
+| Presenting to a team | 5 |
 
 ## My projects
 
