@@ -25,3 +25,4 @@ Outside of UD, I'm the Founder and President of Happy Dog Surf Shop, a 501(c)(3)
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
+- [My second project](projects/project-2.md)
