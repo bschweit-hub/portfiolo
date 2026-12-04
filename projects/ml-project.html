@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Passenger Details Predict Who Survived the Titanic? | Portfolio</title>
+<meta name="description" content="Project: using passenger details to predict who survived the Titanic.">
+<style>
+  :root{
+    --bg:#f5f7fa; --surface:#ffffff; --text:#1f2a37; --muted:#5b6776;
+    --primary:#1f4e79; --accent:#3a7ca5; --tint:#e8f0f7; --border:#dde4ec;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--primary)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+
+  header{background:linear-gradient(135deg,#1f4e79,#3a7ca5);color:#fff;padding:56px 0}
+  .back{display:inline-block;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;
+        margin-bottom:22px;padding:6px 14px;border:1px solid rgba(255,255,255,.6);border-radius:999px;
+        transition:background .15s}
+  .back:hover,.back:focus{background:rgba(255,255,255,.18)}
+  .hero h1{font-size:2.2rem;line-height:1.2;margin-bottom:8px}
+  .hero p{font-size:1.1rem;opacity:.95}
+
+  section{padding:44px 0 8px}
+  h2{font-size:1.4rem;color:var(--primary);margin-bottom:18px;padding-bottom:8px;
+     border-bottom:2px solid var(--tint)}
+  h3{font-size:1.05rem;color:var(--primary);margin-bottom:8px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;
+        padding:20px 22px;margin-bottom:16px}
+
+  .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .tag{background:var(--tint);color:var(--primary);padding:7px 14px;border-radius:999px;
+       font-size:.92rem;font-weight:500}
+
+  .btn{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;
+       padding:12px 24px;border-radius:8px;font-weight:600;margin-right:10px;margin-bottom:10px}
+  .btn:hover{background:var(--accent)}
+  .foot-link{padding:12px 0 8px}
+
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 0}
+
+  @media (max-width:640px){
+    header{padding:36px 0}
+    .hero h1{font-size:1.7rem}
+    section{padding-top:34px}
+    .card{padding:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <a class="back" href="../index.html">← Back to my portfolio</a>
+    <h1>Can Passenger Details Predict Who Survived the Titanic?</h1>
+    <p>A machine learning project</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="overview">
+    <h2>Project Overview</h2>
+
+    <div class="card">
+      <h3>The Business Question</h3>
+      <p>Can passenger details help predict who survived the Titanic?</p>
+    </div>
+
+    <div class="card">
+      <h3>The Data</h3>
+      <p>Passenger records: 891 people with known outcomes and 418 people whose outcomes we needed to predict. Details included ticket class, sex, age, family aboard and fare. Some ages and fares were missing, so I filled them with typical values.</p>
+    </div>
+
+    <div class="card">
+      <h3>What I Did</h3>
+      <p>I tested two prediction methods against a simple "always guess the most common outcome" baseline. I checked each one on data it had not seen before, tuned the settings, and chose a final model that used six passenger details.</p>
+    </div>
+
+    <div class="card">
+      <h3>What I Found</h3>
+      <p>The notebook did not save its accuracy scores, so I can't report a result here.</p>
+    </div>
+
+    <div class="card">
+      <h3>Why It Matters</h3>
+      <p>The same steps can predict customer behavior, such as who might cancel a service, so a company can act early.</p>
+    </div>
+
+    <div class="card">
+      <h3>Tools</h3>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">pandas</span>
+        <span class="tag">scikit-learn</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot-link">
+    <a class="btn" href="https://github.com/bschweit-hub/portfiolo/blob/main/Titanic_Machine_Learning_from_Disaster%20(1).ipynb" target="_blank" rel="noopener">See my full notebook</a>
+    <a class="btn" href="../index.html">← Back to my portfolio</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; <!-- Replace with your name -->Brandon Schweitzer</div>
+</footer>
+
+</body>
+</html>
