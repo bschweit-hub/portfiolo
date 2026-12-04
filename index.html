@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Business Analytics Student</title>
+<meta name="description" content="Portfolio of a business analytics student seeking a data analyst role.">
+<style>
+  :root{
+    --bg:#f5f7fa; --surface:#ffffff; --text:#1f2a37; --muted:#5b6776;
+    --primary:#1f4e79; --accent:#3a7ca5; --tint:#e8f0f7; --border:#dde4ec;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--primary)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+
+  header{background:linear-gradient(135deg,#1f4e79,#3a7ca5);color:#fff;padding:56px 0}
+  .hero{display:flex;align-items:center;gap:32px}
+  .hero img{width:160px;height:160px;border-radius:50%;object-fit:cover;
+            border:4px solid rgba(255,255,255,.85);flex-shrink:0;background:#cfd8e3}
+  .hero h1{font-size:2.2rem;line-height:1.2;margin-bottom:8px}
+  .hero p{font-size:1.1rem;opacity:.95}
+
+  section{padding:44px 0 8px}
+  h2{font-size:1.4rem;color:var(--primary);margin-bottom:18px;padding-bottom:8px;
+     border-bottom:2px solid var(--tint)}
+  h3{font-size:1.05rem}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;
+        padding:20px 22px;margin-bottom:16px}
+  .meta{color:var(--muted);font-size:.92rem}
+  .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+  .card ul{margin:8px 0 0 20px}
+  .card li{margin-bottom:4px}
+  .sub{font-size:1.05rem;color:var(--muted);margin:26px 0 12px}
+
+  .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .tag{background:var(--tint);color:var(--primary);padding:7px 14px;border-radius:999px;
+       font-size:.92rem;font-weight:500}
+
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .project{display:block;text-decoration:none;color:var(--text);background:var(--surface);
+           border:1px solid var(--border);border-radius:12px;padding:22px;
+           transition:transform .15s,box-shadow .15s,border-color .15s}
+  .project:hover,.project:focus{transform:translateY(-3px);
+           box-shadow:0 8px 20px rgba(31,78,121,.12);border-color:var(--accent)}
+  .project h3{color:var(--primary);margin-bottom:6px}
+  .project span{color:var(--accent);font-weight:600;font-size:.92rem}
+
+  .btn{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;
+       padding:12px 24px;border-radius:8px;font-weight:600}
+  .btn:hover{background:var(--accent)}
+
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 0}
+
+  @media (max-width:640px){
+    header{padding:36px 0}
+    .hero{flex-direction:column;text-align:center;gap:20px}
+    .hero img{width:130px;height:130px}
+    .hero h1{font-size:1.7rem}
+    section{padding-top:34px}
+    .card{padding:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <img src="https://github.com/user-attachments/assets/22062617-efa2-4e45-94d4-f52ae8c88685" alt="Portrait photo">
+    <div>
+      <!-- Replace with your name -->
+      <h1>[Your Name]</h1>
+      <p>Business analytics student seeking a data analyst role</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Finance major in the Honors College Program at the University of Delaware's Lerner School of Business. I have built leadership, teamwork and communication skills through work in hospitality, youth education and community service. I am looking for a data analyst position where I can apply my analytical and problem-solving skills.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="card">
+      <div class="row"><h3>Banquet Server, Three Village Inn (Lessing's Hospitality Group)</h3><span class="meta">Apr 2022 – Aug 2023</span></div>
+      <p class="meta">Stony Brook, NY</p>
+      <ul>
+        <li>Catered events including weddings, baby showers, birthday parties and Sweet 16s.</li>
+        <li>Helped set up and break down banquet rooms to meet each event's specifications.</li>
+        <li>Managed multiple tables and tasks while staying composed in fast-paced, high-pressure settings.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Site Assistant and Camp Counselor, Destination Science</h3><span class="meta">Summers 2017 – 2021 (Site Assistant, Aug 2022)</span></div>
+      <ul>
+        <li>Maintained the site and supported smooth daily operations.</li>
+        <li>Worked with New York State-Certified Educators and college students to supervise children ages 4–14.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Camp Counselor, Camp Harbor</h3><span class="meta">Summer 2021</span></div>
+      <p class="meta">Saint James, NY</p>
+      <ul>
+        <li>Oversaw camp activities for children ages 4–6 and provided fun recreational experiences.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Instructor, Journey Martial Arts</h3><span class="meta">Sep 2017 – Mar 2020</span></div>
+      <p class="meta">Miller Place, NY</p>
+      <ul>
+        <li>Taught mixed martial arts and self-defense in five weekly classes for children ages 5–13.</li>
+        <li>Completed a leadership program and earned the rank of Black Belt (Mastery).</li>
+      </ul>
+    </div>
+
+    <h3 class="sub">Leadership Experience and Awards</h3>
+
+    <div class="card">
+      <div class="row"><h3>Rotary Youth Leadership Awards (RYLA)</h3><span class="meta">Crew Member 2023 · Facilitator 2022 · Rylarian 2021</span></div>
+      <ul><li>Worked with the local Rotary to organize annual seminars that support high school students' personal development and leadership skills.</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Presidential Volunteer Service Award – Gold</h3><span class="meta">2018 – 2023</span></div>
+      <ul><li>Completed 100+ community service hours per year in 2018, 2019, 2020, 2021, 2022 and 2023.</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Vice President, Music Production and Composition Club</h3><span class="meta">2023</span></div>
+      <ul><li>Led programs and lectures on musical composition and on producing a finished piece.</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Member, Key Club, Ward Melville High School</h3><span class="meta">2020 – 2023</span></div>
+      <ul><li>Took part in student-led community service projects to improve the community.</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Hugh O'Brian Youth Leadership Conference (HOBY)</h3><span class="meta">June 2021</span></div>
+      <ul><li>Took part in a leadership conference focused on leadership, teamwork, communication and problem-solving.</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>WMHS Music Department Awards</h3><span class="meta">2023</span></div>
+      <ul><li>Excellence in Music Award and Quincy Jones Musicianship Award.</li></ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+      <h3>University of Delaware – Lerner School of Business</h3>
+      <p class="meta">Finance Major · Honors College Program</p>
+    </div>
+
+    <div class="card">
+      <h3>Ward Melville High School</h3>
+      <p class="meta">Regents Diploma · National Honor Society Member · GPA 4.0/4.0</p>
+    </div>
+
+    <div class="card">
+      <h3>University of Massachusetts Amherst</h3>
+      <p class="meta">Summer Pre-College Program · Music and Technology</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="tags">
+      <span class="tag">Leadership</span>
+      <span class="tag">Teamwork</span>
+      <span class="tag">Communication</span>
+      <span class="tag">Problem-Solving</span>
+      <span class="tag">Working Under Pressure</span>
+      <span class="tag">Multitasking</span>
+      <span class="tag">Event Setup and Operations</span>
+      <span class="tag">Music Production</span>
+      <span class="tag">Musical Composition</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <a class="project" href="projects/project-1.html">
+        <h3>My first project</h3>
+        <span>View project →</span>
+      </a>
+      <a class="project" href="projects/project-2.html">
+        <h3>My second project</h3>
+        <span>View project →</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <!-- Replace the href with your LinkedIn profile URL -->
+    <a class="btn" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; <!-- Replace with your name -->[Your Name]</div>
+</footer>
+
+</body>
+</html>
