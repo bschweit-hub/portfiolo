@@ -18,4 +18,4 @@ The same steps can predict customer behavior, such as who might cancel a service
 ## Tools
 Python, pandas, scikit-learn
 
-👉 [See my full notebook](PASTE THE ADDRESS FROM STEP 7 HERE)
+👉 [See my full notebook](Titanic_Machine_Learning_from_Disaster (1).ipynb)
